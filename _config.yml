@@ -1,7 +1,7 @@
-title: "雑記帳"
-description: "思ったことを書きとめておく場所"
+title: "旅の記録"
+description: "行った場所と、そのとき考えたことの覚え書き"
 url: "https://2026justeco-crypto.github.io"
-baseurl: "/zakki"
+baseurl: "/travel"
 lang: ja
 timezone: Asia/Tokyo
 markdown: kramdown

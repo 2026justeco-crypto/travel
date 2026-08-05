@@ -1,9 +1,9 @@
-# 雑記帳
+# 旅の記録
 
 管理画面から記事を書ける個人ブログ。GitHub Pages（Jekyll）で動く。
 
-- 公開URL: https://2026justeco-crypto.github.io/zakki/
-- 管理画面: https://2026justeco-crypto.github.io/zakki/admin/
+- 公開URL: https://2026justeco-crypto.github.io/travel/
+- 管理画面: https://2026justeco-crypto.github.io/travel/admin/
 
 ## 仕組み
 
