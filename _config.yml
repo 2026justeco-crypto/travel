@@ -1,0 +1,19 @@
+title: "雑記帳"
+description: "思ったことを書きとめておく場所"
+url: "https://2026justeco-crypto.github.io"
+baseurl: "/zakki"
+lang: ja
+timezone: Asia/Tokyo
+markdown: kramdown
+
+permalink: /posts/:year/:month/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+exclude:
+  - README.md

@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li class="post-item">
+    <time class="post-item-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+    <a class="post-item-title" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+    {% if post.description %}<p class="post-item-desc">{{ post.description }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+
+{% if site.posts.size == 0 %}
+<p class="empty">まだ記事がありません。</p>
+{% endif %}

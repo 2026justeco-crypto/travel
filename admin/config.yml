@@ -1,0 +1,68 @@
+backend:
+  name: github
+  repo: 2026justeco-crypto/zakki
+  branch: main
+
+media_folder: "assets/images"
+public_folder: "/zakki/assets/images"
+
+locale: ja
+
+collections:
+  - name: "posts"
+    label: "記事"
+    label_singular: "記事"
+    folder: "_posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}}（{{year}}-{{month}}-{{day}}）"
+    sortable_fields: ["date", "title"]
+    fields:
+      - label: "タイトル"
+        name: "title"
+        widget: "string"
+        hint: "記事の見出しです。一覧にもこの文字が並びます"
+
+      - label: "公開日"
+        name: "date"
+        widget: "datetime"
+        date_format: "YYYY-MM-DD"
+        time_format: "HH:mm"
+        format: "YYYY-MM-DD HH:mm:ss +0900"
+        hint: "未来の日付にすると、その日が来るまで表示されません"
+
+      - label: "ひとこと説明"
+        name: "description"
+        widget: "string"
+        required: false
+        hint: "一覧に出る短い説明です。空でも構いません"
+
+      - label: "タグ"
+        name: "tags"
+        widget: "list"
+        required: false
+        hint: "分類に使います。空でも構いません"
+
+      - label: "本文"
+        name: "body"
+        widget: "markdown"
+
+  - name: "settings"
+    label: "サイトの設定"
+    files:
+      - name: "site"
+        label: "タイトルと説明"
+        file: "_data/site.yml"
+        fields:
+          - label: "サイトのタイトル"
+            name: "title"
+            widget: "string"
+            hint: "画面の左上に出る名前です"
+          - label: "サイトの説明"
+            name: "description"
+            widget: "string"
+            hint: "タイトルの下に小さく出る一文です"
+          - label: "フッターに出す名前"
+            name: "footer_name"
+            widget: "string"
+            hint: "ページ下部の著作権表示に使います"
